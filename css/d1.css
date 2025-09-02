@@ -1,0 +1,63 @@
+.padre{
+    background-color: gold;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    height: 500px;
+    flex-wrap: wrap-reverse;
+    flex-grow: 200PX;
+    justify-content: center;
+    align-items: center;
+
+}
+.padre .caja{
+    background-color: darkcyan;
+    margin: 5px ;
+    border: 4px;
+    border-style: solid;
+    color: crimson;
+    font-size: 25px;
+    border-radius: 10px;
+    width: 130px;
+}
+
+*{
+    margin: 10px;
+}
+.padre-grid{
+    background-color: blueviolet;
+    padding: 10px;
+    font-size: 25px;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1FR 1fr ;
+    grid-template-rows: 1fr 3fr 1fr ;
+}
+.padre-grid .a{
+    background-color: darkturquoise;
+    grid-column: 1/4;
+    grid-row: 1/1;
+}
+.padre-grid .b{
+    background-color: chocolate;
+    grid-column: 2/2;
+    grid-row: 2/2;
+}
+.padre-grid .c{
+    background-color: cadetblue;
+    grid-column: 1/2;
+    grid-row: 2/2;
+}
+.padre-grid .d{
+    background-color: crimson;
+    grid-column: 3/3;
+    grid-row:2/3;
+}
+.padre-grid .e{
+    background-color: darkseagreen;
+    grid-column: 1/4;
+}
+.imag{
+    width: 50px;
+    height: 50px;
+}
